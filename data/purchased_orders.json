@@ -1,0 +1,31 @@
+{
+    "PO-501": {
+        "vendor": "BrightStar Office Supply",
+        "currency": "USD",
+        "approved_total": 88.00,
+        "items": [
+            {
+                "description": "A4 Paper Reams",
+                "qty": 5,
+                "unit_price": 10.00
+            },
+            {
+                "description": "Desk Pens Box",
+                "qty": 2,
+                "unit_price": 15.00
+            }
+        ]
+    },
+    "PO-502": {
+        "vendor": "Staples Wholesale",
+        "currency": "USD",
+        "approved_total": 250.00,
+        "items": [
+            {
+                "description": "Ergonomic Chair Mat",
+                "qty": 2,
+                "unit_price": 125.00
+            }
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+Vendor: Staples Wholesale
+Invoice Number: INV-1003
+PO Number: PO-502
+Currency: USD
+- Ergonomic Chair Mat | qty: 2 | price: 125.00
+Subtotal: 250.00
+Tax: 20.00
+Total: 290.00

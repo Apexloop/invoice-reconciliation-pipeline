@@ -1,0 +1,21 @@
+{
+    "vendor": "BrightStar Office Supply",
+    "invoice_number": "INV-1002",
+    "po_number": "PO-501",
+    "currency": "USD",
+    "line_items": [
+        {
+            "description": "A4 Paper Reams",
+            "qty": 5,
+            "unit_price": 10.00
+        },
+        {
+            "description": "Desk Pens Box",
+            "qty": 2,
+            "unit_price": 15.00
+        }
+    ],
+    "subtotal": 80.00,
+    "tax": 8.00,
+    "total": 88.00
+}

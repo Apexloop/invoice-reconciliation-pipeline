@@ -1,0 +1,20 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Generated database, tracking, and report outputs
+data/invoices.db
+data/*.db-journal
+data/*.db-wal
+data/processed_files.json
+outputs/
+
+# IDE / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db

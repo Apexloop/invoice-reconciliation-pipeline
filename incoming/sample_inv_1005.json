@@ -1,0 +1,16 @@
+{
+    "vendor": "Staples Wholesale",
+    "invoice_number": "INV-1005",
+    "po_number": "PO-502",
+    "currency": "USD",
+    "line_items": [
+        {
+            "description": "Ergonomic Chair Mat",
+            "qty": 2,
+            "unit_price": 125.00
+        }
+    ],
+    "subtotal": 250.00,
+    "tax": 0.00,
+    "total": 250.00
+}
